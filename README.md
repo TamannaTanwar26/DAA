@@ -1,5 +1,63 @@
 # DAA
 Design and Analysis of Algorithms Program
+# Design and Analysis of Algorithms (DAA)
+
+This repository contains Python programs based on Design and Analysis of Algorithms.
+
+## 📚 Index of Programs
+
+| S.No. | Program Name |
+|---|---|
+| 1 | Graphs Using Matplotlib |
+| 2 | Time Execution |
+| 3 | Memory Used |
+| 4 | Time Complexity |
+| 5 | Linear Search |
+| 6 | Largest Element |
+| 7 | Smallest Element |
+| 8 | Bubble Sort – Ascending Order |
+| 9 | Bubble Sort – Descending Order |
+| 10 | Insert Element at the End |
+| 11 | Insert Element at a Specified Position |
+| 12 | Delete Element from a Specified Position |
+| 13 | Delete Element by Value |
+| 14 | Factorial Using Recursion |
+| 15 | Sum of Numbers Using Recursion |
+| 16 | Fibonacci Series Using Recursion |
+| 17 | Graph Representation Using Classes and Objects |
+| 18 | Represent the Given Directed Graph |
+| 19 | Represent the Given Directed Graph |
+| 20 | Graph Creation Using User Input |
+| 21 | Depth First Search (DFS) |
+| 22 | Directed Graph |
+| 23 | Weighted Graph |
+| 24 | Undirected Graph |
+| 25 | Weighted Directed Graph |
+| 26 | Weighted Undirected Graph |
+| 27 | Dijkstra Algorithm |
+| 28 | Bellman-Ford Algorithm |
+| 29 | Execution Time |
+| 30 | Memory Used |
+| 31 | Prim's Algorithm |
+| 32 | Kruskal's Algorithm |
+| 33 | Binary Search Tree (BST) |
+| 34 | Floyd-Warshall Algorithm |
+
+## 💻 Language Used
+- Python
+
+## 📌 Topics Covered
+- Searching Algorithms
+- Sorting Algorithms
+- Recursion
+- Graph Algorithms
+- Shortest Path Algorithms
+- Minimum Spanning Tree
+- Time Complexity
+- Space Complexity
+
+## 👩‍💻 Author
+Tamanna Tanwar
 
 ## Program 1: Graphs using Matplotlib
 # Aim: To plot single-line and multiple-line graphs using Matplotlib.
